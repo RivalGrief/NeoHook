@@ -1,0 +1,11 @@
+name: NeoHook
+version: 1.0.0
+main: com.neohook.neohook.NeoHook
+api-version: "1.16"
+author: NeoStudio
+description: Грапплинг-крюк для перемещения по карте
+
+commands:
+  hook:
+    description: Получить грапплинг-крюк
+    usage: /hook
